@@ -1,0 +1,69 @@
+{
+    "data":{
+        "content_type":103,
+        "conversation_id":"S:16888xx2_788130228xxx12998",
+        "duration":15,
+        "file_size":1043363,
+        "height":0,
+        "is_pc":0,
+        "local_id":"2824",
+        "receiver":"16888xx8682",
+        "send_time":"1639407800",
+        "sender":"7881302xx98",
+        "sender_name":"小邪",
+        "server_id":"1099032",
+        "width":0,
+        "cdn_type": 1,
+        "cdn":{
+            "aes_key":"1a7a19b30e56200d12a175be19de59cc",
+			"file_id":"",
+			"file_name":"",
+            "auth_key":"v1_84d696afdc73fbf997931c6eb898facc4830ae5cb891060fdd5cca540beccd2de52564de133cf19ee5ea80775ceb70f7b139872dcfcc6ede751b9b2086b74f6c",
+            "md5":"ec8ea598dfbde57970f8018069ec378f",
+            "preview_img_size":2239,
+            "preview_img_url":"https:\/\/imunion.weixin.qq.com\/cgi-bin\/mmae-bin\/tpdownloadmedia?param=v1_84d696afdc73fbf997931c6eb898facc4830ae5cb891060fdd5cca540beccd2d2ddab6162fdd3427e81a1ae5dbcad12358e9dec3778c65e55408d08440b03b0031850fc794ab3c68e2fef0df44e83dd8bd29f1e0f9e13e425a329b9bdfed8ed8c6800f8da16c219ceb69f037b35da7a2a47f723624e84acd57b058ad7648bcdd486e54bff62ed6fee3d44fe566207101c8f785e5bc7cdb600b7c157acb88bf158ae1792c2038d6155a929553fa352cc6cd5e2e42d4880dc814d231069e08f81fa6d108c4e568f72ba545765e46103eb5fa795a1158b0bada68a5483f8e7ae10f8999d2c1f119c9d2a1d082e3509cfb7f",
+            "size":1043363,
+            "url":"https:\/\/imunion.weixin.qq.com\/cgi-bin\/mmae-bin\/tpdownloadmedia?param=v1_84d696afdc73fbf997931c6eb898facc4830ae5cb891060fdd5cca540beccd2d8e3bf620dba09b2d39c4a84d0c952b7a878df830c0208b23db99b4d8e2a09d32320fd4886a043754b037c25e0ad3b59a3a773148b11a8438f8f77893ea639a73de77e07fee289282ec47b209f7609d677df8245d9762662f863483b137bd82f85727d6e7d4d0e296d5192bac9fc6a20ed9b004827226fa51b9d2020c8a3f2254b6c4217de5aba7cba24a75c929ec900eb8ef34cb89360274dffcfc73d0d8979cc6b4f55b52bf96d3303a8d27fa6ff59dee27eafe9e259d80099450b6e1f89034fb4b16f0c4cbbf03e02059d11d75a219"
+        }
+    },
+    "type":11043
+}
+{
+    "event": "20004",
+    "description": "视频消息事件",
+    "time": "{{data.send_time}}",
+    "data": {
+        "instanceId": "string",
+        "robotId": "string",
+        "sendTime": "{{data.send_time}}",
+        "localId": "{{data.local_id}}",
+        "serverId": "{{data.server_id}}",
+        "appInfo": "string",
+        "messageType": 103,
+        "cdnData": {
+            "aes_key": "{{data.cdn.aes_key}}",
+            "auth_key": "{{data.cdn.auth_key}}",
+			"file_id": "{{data.cdn.file_id}}",
+            "file_name": "{{data.cdn.file_name}}",
+			"file_type":4,           
+            "preview_img_size": "{{data.cdn.preview_img_size}}",
+            "preview_img_url": "{{data.cdn.preview_img_url}}",
+            "height": "{{data.height}}",
+            "md5": "{{data.cdn.md5}}",
+            "size": "{{data.cdn.size}}",
+            "url": "{{data.cdn.url}}",
+            "width": "{{data.width}}"
+        },
+        "cdnType": "{{data.cdn_type}}",
+        "height": "{{data.height}}",
+        "width": "{{data.width}}",
+        "duration": "{{data.duration}}",
+        "messageSource": 0,
+        "conversationId": "{{data.conversation_id}}",
+        "fromWxId": "{{data.sender}}",
+        "toWxId": "{{data.receiver}}",
+        "fromNickName": "{{data.sender_name}}",
+        "isPc": "{{data.is_pc}}"
+    }
+}  
+

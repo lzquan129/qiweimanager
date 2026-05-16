@@ -1,0 +1,55 @@
+{
+    "data":{
+        "content_type":102,
+        "conversation_id":"S:1688850xx82_78813022xx998",
+        "is_pc":0,
+        "local_id":"2823",
+        "receiver":"16888xx328682",
+        "send_time":"1639407706",
+        "sender":"78813022xx2998",
+        "sender_name":"小邪",
+        "server_id":"1099029",
+        "cdn_type" : 1,
+        "cdn":{
+            "aes_key":"901e7f14fcd5edca41b63f88fabaf2e1",
+            "auth_key":"v1_84d696afdc73fbf997931c6eb898facc4830ae5cb891060fdd5cca540beccd2d4dfcdfccb3fee1ae235af88d4b6b58235ad38d6ca1ebec83740747abeb9ba310",
+            "file_name":"HttpCanary.apk.1",
+			"file_id":"",
+            "md5":"59f9ca6f053d76afd17132b4f78c4c1b",
+            "size":9957248,
+            "url":"https:\/\/imunion.weixin.qq.com\/cgi-bin\/mmae-bin\/tpdownloadmedia?param=v1_84d696afdc73fbf997931c6eb898facc4830ae5cb891060fdd5cca540beccd2d43f1d5e6d03c22235d1882ffb730d6828bbc770e5c8762ae84b515c47c2e102d241c2eee181591b5762aef3806ebe71778f7b62f466439ddcd8519eb33b697024e856ac48f314f561544a7884f650494f3fcfbf1528c930f73832d32a2a4c5aa4e87856e7a53eb3a57d89d542331b7e056a97135232839442a2b7d0ff6f13e780efa77dd28c3bd12f67f5c5593762cec96865657bc6aeb0b44f6ea960257f428742c406fc2dcd767a63d04b7a01bd9eb7f099c74fea522160d8a77504b31906c2a574e2f66ecd6253dd29698732ebe4b"
+        }
+    },
+    "type":11045
+}
+{
+    "event": "20005",
+    "description": "文件消息事件",
+    "time": "{{data.send_time}}",
+    "data": {
+        "instanceId": "string",
+        "robotId": "string",
+        "sendTime": "{{data.send_time}}",
+        "localId": "{{data.local_id}}",
+        "serverId": "{{data.server_id}}",
+        "appInfo": "string",
+        "messageType": 103,
+        "cdnData": {
+            "aes_key": "{{data.cdn.aes_key}}",
+            "auth_key": "{{data.cdn.auth_key}}",
+			"file_id": "{{data.cdn.file_id}}",
+            "file_name": "{{data.cdn.file_name}}",
+			"file_type":5,
+            "md5": "{{data.cdn.md5}}",
+            "size": "{{data.cdn.size}}",
+            "url": "{{data.cdn.url}}"
+        },
+        "cdnType": "{{data.cdn_type}}",
+        "messageSource": 0,
+        "conversationId": "{{data.conversation_id}}",
+        "fromWxId": "{{data.sender}}",
+        "toWxId": "{{data.receiver}}",
+        "fromNickName": "{{data.sender_name}}",
+        "isPc": "{{data.is_pc}}"
+    }
+}

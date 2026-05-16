@@ -1,0 +1,49 @@
+{
+    "data":{
+        "content_type":29,
+        "conversation_id":"S:1688850xx8682_78813xxx3912998",
+        "height":450,
+        "is_pc":0,
+        "local_id":"2822",
+        "name":"动画表情",
+        "receiver":"1688xxxxxx682",
+        "send_time":"1639407654",
+        "sender":"788130xxx98",
+        "sender_name":"小邪",
+        "server_id":"1099026",
+        "source_type":102,
+        "type":2,
+        "url":"https:\/\/wework.qpic.cn\/wwpic\/wwwx_f2e79eaafc0a12dc6e382e6ff361bffb\/0",
+        "width":600
+    },
+    "type":11048
+}
+{
+    "event": "20006",
+    "description": "表情消息事件",
+    "time": "{{data.send_time}}",
+    "data": {
+        "instanceId": "string",
+        "robotId": "string",
+        "sendTime": "{{data.send_time}}",
+        "localId": "{{data.local_id}}",
+        "serverId": "{{data.server_id}}",
+        "appInfo": "string",
+        "messageType": 103,
+        "cdnData": {
+            "aes_key": "",
+            "file_id": "string",
+            "md5": ""
+        },
+        "cdnType": 1,
+        "messageSource": 0,
+        "conversationId": "{{data.conversation_id}}",
+        "fromWxId": "{{data.sender}}",
+        "toWxId": "{{data.receiver}}",
+        "fromNickName": "{{data.sender_name}}",
+        "isPc":0,
+        "type":0,
+        "sourceType":0,
+        "url": "{{data.url}}"       
+    }
+}

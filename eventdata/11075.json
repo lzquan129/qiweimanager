@@ -1,0 +1,23 @@
+{
+    "data":{
+        "op_user_id":"1688850xx682",
+        "op_user_name":"小邪",
+        "room_conversation_id":"R:1069xx013643",
+        "room_name":"一x、小邪"
+    },
+    "type":11075
+}
+{
+    "event": "20023",
+    "description": "主动退群通知事件",
+    "time": "{{data.send_time}}",
+    "data": {
+        "instanceId": "string",
+        "robotId": "string",
+        "sendTime": "{{data.send_time}}",        
+        "opUserId": "{{data.op_user_id}}",
+        "opUserName": "{{data.op_user_name}}",
+        "roomConversationId": "{{data.room_conversation_id}}",
+        "roomName": "{{data.room_name}}"
+    }
+}

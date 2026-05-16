@@ -1,0 +1,25 @@
+{
+    "data":{
+        "avatar":"http:\/\/wx.qlogo.cn\/mmhead\/UOCHvzUGAIU6r51scmeNibicnYs4KzTtIee8QY0MwIRfkukxxGw\/0",
+        "corp_id":"1970325xx6788",
+        "nickname":"小邪",
+        "sex":1,
+        "user_id":"788130xxxx912998",
+    },
+    "type":11173
+}
+{
+    "event": "20019",
+    "description": "被删除通知事件",
+    "time": "",
+    "data": {
+        "instanceId": "string",
+        "robotId": "string",
+        "sendTime": "",
+        "avatarUrl": "{{data.avatar}}",
+        "corpId": "{{data.corp_id}}",
+        "nickname": "{{data.nickname}}",
+        "sex": "{{data.sex}}",
+        "userId": "{{data.user_id}}"
+    }
+}

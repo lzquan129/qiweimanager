@@ -1,0 +1,16 @@
+{
+    "type": "transferVWorkGroupOwner",
+    "params": {
+        "robotId": "机器人微信id",
+        "instanceId": "实例id 和 robotId 二者填一者就可以",
+        "conversationId": "string",
+        "userId": "string"
+    }
+}
+{
+    "type":11090,
+    "data":{
+        "room_conversation_id":"{{params.conversationId}}",
+        "user_id":"{{params.userId}}"
+    }
+}

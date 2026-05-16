@@ -1,0 +1,10 @@
+{
+  "callbackConfig": {
+    "callbackUrl": "http://122.152.234.62:48081/admin-api/crm/work-wx-chat-record-callback/startBotCallback",
+    "callbackToken": "d5e9931c1af14ea89150560cd47514a2",
+    "httpPort": "10001",
+    "enableCallback": true,
+    "enableCloudAuth": false
+  },
+  "lastUpdated": 1756791901
+}

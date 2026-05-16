@@ -1,0 +1,14 @@
+{
+    "type": "searchVWorkUserInfo",
+    "params": {
+        "robotId": "机器人微信id",
+        "instanceId": "实例id 和 robotId 二者填一者就可以",
+        "keyword": "string"
+    }
+}
+{
+    "type": 11052,
+    "data": {
+        "keyword": "{{params.keyword}}"
+    }
+}

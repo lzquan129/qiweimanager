@@ -1,0 +1,40 @@
+{
+    "data":{
+        "acctid":"",
+        "avatar":"http:\/\/wx.qlogo.cn\/mmhead\/UOCHvzUGAIU6r51scmeNibicnYs4KzTtIee8QY0MwIRfkuke16H6M1Gw\/0",
+        "conversation_id":"S:16888xx328682_78813022xx2998",
+        "corp_id":"1970325xxx6788",
+        "mobile":"",
+        "nickname":"",
+        "position":"",
+        "realname":"",
+        "remark":"",
+        "sex":1,
+        "unionid":"ozynqsiVdxxx6y7gWmY3JY",
+        "user_id":"788130xx912998",
+        "username":"小邪"
+    },
+    "type":11076
+}
+{
+    "event": "20027",
+    "description": "好友新增通知事件",
+    "time": "",
+    "data": {
+        "instanceId": "string",
+        "robotId": "string",
+        "sendTime": "",
+        "avatarUrl": "{{data.avatar}}",
+        "corpId": "{{data.corp_id}}",
+        "acctId": "{{data.acctid}}",
+        "mobile": "{{data.mobile}}",
+        "position": "{{data.position}}",
+        "realName": "{{data.realname}}",
+        "remark": "{{data.remark}}",
+        "unionId": "{{data.unionid}}",
+        "nickname": "{{data.nickname}}",
+        "sex": "{{data.sex}}",
+        "userId": "{{data.user_id}}",
+        "username": "{{data.username}}"        
+    }
+}

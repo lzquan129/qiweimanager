@@ -1,0 +1,20 @@
+{
+    "type": "addVWorkSearchVWorkUser",
+    "params": {
+        "robotId": "机器人微信id",
+        "instanceId": "实例id 和 robotId 二者填一者就可以",
+        "userId": "string",
+        "corpId": "string",
+        "ticket": "string",
+        "verify": "string"
+    }
+}
+ {
+    "type":11088,
+    "data":{
+        "user_id":"{{params.userId}}",
+        "corp_id":"{{params.corpId}}",
+        "ticket": "{{params.ticket}}",
+        "verify":"{{params.verify}}"
+    }
+}

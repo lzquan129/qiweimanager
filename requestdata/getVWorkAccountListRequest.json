@@ -1,0 +1,12 @@
+{
+    "type": "getVWorkAccountListRequest",
+    "params": {
+        "status": 1
+    }
+}
+ {
+   "data": { 
+		"status": 1
+   },
+   "type": 10003
+ }

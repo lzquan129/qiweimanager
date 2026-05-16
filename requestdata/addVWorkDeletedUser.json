@@ -1,0 +1,18 @@
+{
+    "type": "addVWorkDeletedUser",
+    "params": {
+        "robotId": "机器人微信id",
+        "instanceId": "实例id 和 robotId 二者填一者就可以",
+        "userId": "string",
+        "corpId": "string",
+        "verify": "string"
+    }
+}
+{
+    "type":11152,
+    "data":{
+        "user_id":"{{params.userId}}",
+        "corp_id":"{{params.corpId}}",
+        "verify":"{{params.verify}}"
+    }
+}

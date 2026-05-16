@@ -1,0 +1,51 @@
+{
+    "data":{
+        "auth_deviceid":"",
+        "corpid":1970325xxx41886,  // 公司id
+        "easykey":"",
+        "gid":0,
+        "gid_sk1":"",
+        "gid_tgt":"",
+        "icon_url":"http:\/\/wework.qpic.cn\/bizmail\/IHgRKfv9SqpPJEZUfiaUfqMkckbS0ELewgZkibwCwwxxxxwx":false,
+        "keep_sec":0,
+        "lang_type":0,
+        "logo":"https:\/\/p.qlogo.cn\/bizmail\/1icHEZ7oxxxic8d5PQsYBjI6YtiaMz3qP2JUfiafn3xxxyfQNa4sg\/0",  // 公司头像
+        "nick_name":"小邪",
+        "qrcode_key":"2D1BF812D2E7F56BED5276EE7E1C5833",
+        "sk1":"",
+        "st_gid_ticket":"",
+        "status":1,
+        "tgt":"",
+        "vid":168885xx28682,  // 用户id
+        "wxlogindata":{
+        }
+    },
+    "type":11174
+}
+{
+    "event": "20026",
+    "description": "登录二维码状态通知事件",
+    "time": "{{data.send_time}}",
+    "data": {
+        "instanceId": "string",
+        "robotId": "string",
+        "sendTime": "{{data.send_time}}",
+        "authDeviceId": "{{data.auth_deviceid}}",
+        "corpId": "{{data.corpid}}",
+        "easyKey": "{{data.easykey}}",
+        "gid": "{{data.gid}}",
+        "gidSk1": "{{data.gid_sk1}}",
+        "gidTgt": "{{data.gid_tgt}}",
+        "iconUrl": "{{data.icon_url}}",
+        "keepSec": "{{data.keep_sec}}",
+        "langType": "{{data.lang_type}}",
+        "logo": "{{data.logo}}",
+        "nickname": "{{data.nick_name}}",
+        "qrcodeKey": "{{data.qrcode_key}}",
+        "sk1": "{{data.sk1}}",
+        "stGidTicket": "{{data.st_gid_ticket}}",
+        "status": "{{data.status}}",
+        "tgt": "{{data.tgt}}",
+        "vid": "{{data.vid}}"
+    }
+}

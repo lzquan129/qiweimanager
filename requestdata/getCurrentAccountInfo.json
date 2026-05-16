@@ -1,0 +1,11 @@
+{
+    "type": "getCurrentAccountInfo",
+    "params": {
+        "robotId": "机器人微信id",
+        "instanceId": "实例id 和 robotId 二者填一者就可以"       
+    }
+}
+{
+    "type": 11035,
+    "data": {}
+}

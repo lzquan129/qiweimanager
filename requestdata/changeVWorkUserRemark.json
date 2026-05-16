@@ -1,0 +1,16 @@
+{
+    "type": "changeVWorkUserRemark",
+    "params": {
+        "robotId": "机器人微信id",
+        "instanceId": "实例id 和 robotId 二者填一者就可以",
+        "userId": "string",
+        "remark": "string"
+    }
+}
+{
+    "type":11054,
+    "data":{
+        "user_id":"{{params.userId}}",
+        "remark":"{{params.remark}}"
+    }
+}

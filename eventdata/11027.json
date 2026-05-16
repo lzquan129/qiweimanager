@@ -1,0 +1,15 @@
+{
+    "data":{
+        "user_id":"16888xxxxxx"
+    },
+    "type":11027
+}
+{
+    "event": "20009",
+    "description": "用户退出通知事件",
+    "time": 1726826627676,
+    "data": {
+        "instanceId": "string",
+        "robotId": "string"
+    }
+}

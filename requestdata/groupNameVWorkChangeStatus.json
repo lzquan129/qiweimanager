@@ -1,0 +1,16 @@
+{
+    "type": "groupNameVWorkChangeStatus",
+    "params": {
+        "robotId": "机器人微信id",
+        "instanceId": "实例id 和 robotId 二者填一者就可以",
+        "conversationId": "string",
+        "status": 0
+    }
+}
+{
+    "type":11108,
+    "data":{
+        "room_conversation_id":"{{params.conversationId}}",
+        "status":"{{params.status}}"
+    }
+}
